@@ -54,6 +54,7 @@
         "query_builder": "Query Builder",
         "catalogue": "Data Catalogue",
         "openapi": "API Docs",
+        "mcp": "MCP Server",
         "redelineation": "Redelineation",
         "theme": "Theme",
         "light": "Light",
